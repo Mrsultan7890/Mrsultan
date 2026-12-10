@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:080d14,45:102932,100:00d6b3&height=240&section=header&text=M%20SULTAN&fontSize=58&fontColor=ecfffb&fontAlignY=43&desc=SECURITY%20RESEARCH%20%E2%80%A2%20AI%20%E2%80%A2%20DEVELOPER%20TOOLS&descSize=16&descAlignY=68&descColor=9ab8bd&animation=fadeIn&stroke=00d6b3&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:080d14,42:12212a,72:201c3a,100:00d6b3&height=240&section=header&text=Mrsultan&fontSize=60&fontColor=ecfffb&fontAlignY=43&desc=SECURITY%20RESEARCH%20%E2%80%A2%20AI%20%E2%80%A2%20DEVELOPER%20TOOLS&descSize=16&descAlignY=68&descColor=b4c2d4&animation=fadeIn&stroke=00d6b3&strokeWidth=1" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00D6B3&center=true&vCenter=true&width=720&height=42&lines=Building+useful+tools+for+security+research;Exploring+AI%2C+CTI%2C+and+OSINT+workflows;Turning+ideas+into+practical+software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=9B8CFF&center=true&vCenter=true&width=720&height=42&lines=Building+useful+tools+for+security+research;Exploring+AI%2C+CTI%2C+and+OSINT+workflows;Turning+ideas+into+practical+software)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,13 +15,13 @@
 
 ---
 
-## About
+## ◈ About
 
 I build software and research tools across **cybersecurity, threat intelligence, OSINT, AI, and developer workflows**. I enjoy taking an idea from a small experiment to a usable project, with an emphasis on clear documentation and responsible use.
 
 > **Current focus** · AI-assisted research · security tooling · local-first developer tools
 
-## Featured projects
+## ✦ Featured projects
 
 <table>
 <tr>
@@ -31,7 +31,7 @@ I build software and research tools across **cybersecurity, threat intelligence,
 <p><strong>Rust · Tree-sitter · MCP</strong></p>
 <p>A local-first CLI and MCP stdio server for building compact codebase maps, packing session handoffs, and auditing/redacting secret-like content.</p>
 
-<a href="https://pypi.org/project/tmb-mcp/"><img src="https://img.shields.io/pypi/v/tmb-mcp?style=flat-square&color=00b894&label=PyPI%20tmb-mcp" alt="tmb-mcp on PyPI"/></a>
+<a href="https://pypi.org/project/tmb-mcp/"><img src="https://img.shields.io/pypi/v/tmb-mcp?style=flat-square&color=00d6b3&label=PyPI%20tmb-mcp" alt="tmb-mcp on PyPI"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -40,7 +40,7 @@ I build software and research tools across **cybersecurity, threat intelligence,
 <p><strong>Python · Async crawling · Search</strong></p>
 <p>A Python crawling and relevance-ranking library combining asynchronous crawling with BM25 and optional semantic ranking, structured extraction, and a CLI.</p>
 
-<a href="https://pypi.org/project/crawl-relevance-layers/"><img src="https://img.shields.io/pypi/v/crawl-relevance-layers?style=flat-square&color=00b894&label=PyPI%20CRL" alt="CRL on PyPI"/></a>
+<a href="https://pypi.org/project/crawl-relevance-layers/"><img src="https://img.shields.io/pypi/v/crawl-relevance-layers?style=flat-square&color=8a7dff&label=PyPI%20CRL" alt="CRL on PyPI"/></a>
 
 </td>
 </tr>
@@ -96,12 +96,12 @@ I build software and research tools across **cybersecurity, threat intelligence,
 
 <div align="center">
 
-<a href="https://github.com/whoistheblackhat/cipherpoint"><img src="https://img.shields.io/badge/CipherPoint-CTF%20platform-101820?style=for-the-badge&logo=github&logoColor=00D6B3" alt="CipherPoint CTF platform"/></a>
-<a href="https://github.com/whoistheblackhat/Cipher-machines"><img src="https://img.shields.io/badge/Cipher%20Machines-Browser%20labs-101820?style=for-the-badge&logo=github&logoColor=00D6B3" alt="Cipher Machines browser labs"/></a>
+<a href="https://github.com/whoistheblackhat/cipherpoint"><img src="https://img.shields.io/badge/CipherPoint-CTF%20platform-17162b?style=for-the-badge&logo=github&logoColor=9B8CFF" alt="CipherPoint CTF platform"/></a>
+<a href="https://github.com/whoistheblackhat/Cipher-machines"><img src="https://img.shields.io/badge/Cipher%20Machines-Browser%20labs-17162b?style=for-the-badge&logo=github&logoColor=9B8CFF" alt="Cipher Machines browser labs"/></a>
 
 </div>
 
-## Tools & technologies
+## ⌘ Tools & technologies
 
 <div align="center">
 
@@ -113,19 +113,19 @@ I build software and research tools across **cybersecurity, threat intelligence,
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OSINT-102932?style=flat-square&logoColor=00D6B3"/>
-<img src="https://img.shields.io/badge/Threat%20Intelligence-102932?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI%20%26%20ML-102932?style=flat-square"/>
-<img src="https://img.shields.io/badge/Security%20Research-102932?style=flat-square"/>
-<img src="https://img.shields.io/badge/MCP-102932?style=flat-square"/>
+<img src="https://img.shields.io/badge/OSINT-17162b?style=flat-square&logoColor=00D6B3"/>
+<img src="https://img.shields.io/badge/Threat%20Intelligence-17162b?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-17162b?style=flat-square"/>
+<img src="https://img.shields.io/badge/Security%20Research-17162b?style=flat-square"/>
+<img src="https://img.shields.io/badge/MCP-17162b?style=flat-square"/>
 
 </div>
 
-## GitHub activity
+## ◌ GitHub activity
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mrsultan7890&bg_color=0d1117&color=9ab8bd&line=00d6b3&point=8a7dff&area_color=102932&area=true&hide_border=true&radius=8" alt="GitHub contribution activity"/>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mrsultan7890&bg_color=0d1117&color=b4c2d4&line=9b8cff&point=00d6b3&area_color=12212a&area=true&hide_border=true&radius=8" alt="GitHub contribution activity"/>
 
 <br/>
 
@@ -139,6 +139,6 @@ I build software and research tools across **cybersecurity, threat intelligence,
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d6b3,55:102932,100:080d14&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9b8cff,50:12212a,100:080d14&height=100&section=footer"/>
 
 </div>
